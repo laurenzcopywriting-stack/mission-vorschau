@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#082526">
 <link rel="preload" href="fonts/opensans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="bilder/logo-ring.webp">
-<link rel="stylesheet" href="css/style.css?v=3012k">
+<link rel="stylesheet" href="css/style.css?v=3112b">
 </head>
 <body>
 <header class="kopf steht"><img src="bilder/logo.webp" width="522" height="201" alt="Make a Better World"></header>
@@ -18,6 +18,7 @@
       <p class="kicker" id="anrede">Ihre Auswertung</p>
       <h1 id="titel">Ihre Auswertung</h1>
       <div id="text"></div>
+      <a class="knopf" href="#termin">Auswertung besprechen</a>
     </div>
     <div class="ring-halter"><div id="ring"></div><ul class="legende" id="legende"></ul></div>
   </section>
@@ -25,20 +26,26 @@
 
   <section class="video" id="video" hidden><h2 class="nur-vorlesen">Mein Video zu Ihrer Hürde</h2></section>
 
-  <section class="anruf">
+  <section class="anruf" id="termin" aria-labelledby="te">
     <div class="text">
-      <h2>So geht es weiter: Ich rufe Sie an</h2>
-      <p id="wann"></p>
-      <p>Nehmen Sie sich etwa 15 Minuten. Ich habe Ihre Antworten vor mir und frage nach, was dahintersteckt. Danach wissen Sie, wo Sie ansetzen und wie Sie in drei Monaten vom Wunsch zum Plan und zu den ersten Schritten kommen.</p>
-      <p>Ihr Joachim Buff</p>
+      <h2 id="te">Holen Sie alles aus Ihrer Auswertung heraus</h2>
+      <p>Ich habe Ihre Antworten vor mir und frage nach, was dahintersteckt. Danach wissen Sie:</p>
+      <ul class="vorteile">
+        <li><strong>Warum Sie an dieser Hürde hängen bleiben,</strong> obwohl Sie schon einiges versucht haben</li>
+        <li><strong>Wo Sie zuerst ansetzen,</strong> damit Sie Ihre Kraft nicht an der falschen Stelle verbrauchen</li>
+        <li><strong>Wie Sie in drei Monaten vom Wunsch zu den ersten Schritten kommen,</strong> ohne alles hinzuwerfen</li>
+      </ul>
+      <a class="knopf" id="termin-knopf" target="_blank" rel="noopener">Termin aussuchen</a>
+      <p class="sonst" id="wann"></p>
     </div>
     <div class="foto" role="img" aria-label="Joachim Buff lächelt in die Kamera"></div>
   </section>
+  <section class="kalender" id="kalender" aria-label="Termin aussuchen" tabindex="-1" hidden></section>
 
   <section class="abschnitt zweispalt">
     <div><h2>Was Sie jetzt besser lassen</h2><p id="wenig"></p></div>
     <div>
-      <h2>Eine Folge aus meinem Podcast bis zum Anruf</h2>
+      <h2>Eine Folge aus meinem Podcast bis zu unserem Gespräch</h2>
       <figure style="margin-top:1.4rem"><blockquote id="zitat"></blockquote><figcaption id="wer"></figcaption></figure>
       <a class="weiter" id="folge" target="_blank" rel="noopener"></a>
     </div>
@@ -48,8 +55,8 @@
   <p>Make a Better World Coaching &amp; Consulting, Nürnberg</p>
   <nav aria-label="Rechtliches"><a href="https://find-your-mission.com/impressum/">Impressum</a><a href="https://find-your-mission.com/datenschutz/">Datenschutz</a></nav>
 </footer>
-<script src="js/quiz-daten.js?v=3012k"></script>
-<script src="js/ring.js?v=3012k"></script>
-<script src="js/ergebnis.js?v=3012k"></script>
+<script src="js/quiz-daten.js?v=3112b"></script>
+<script src="js/ring.js?v=3112b"></script>
+<script src="js/ergebnis.js?v=3112b"></script>
 </body>
 </html>

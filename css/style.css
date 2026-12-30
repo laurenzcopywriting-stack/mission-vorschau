@@ -247,8 +247,18 @@ form .knopf{margin-top:1.7rem}
 .legende b{text-align:right}
 .anruf{background:var(--sonne);color:#1d1503;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);align-items:end;gap:2rem;padding:clamp(3.5rem,7vw,6.5rem) var(--rand) 0;overflow:clip}
 .anruf .text{padding-bottom:clamp(3.5rem,7vw,6.5rem)}
-.anruf h2{max-width:16ch}
+.anruf h2{max-width:22ch}
 .anruf p{margin-top:1.3rem;max-width:48ch;font-size:1.125rem}
+.anruf .vorteile{display:grid;gap:.9rem;margin-top:1.4rem;max-width:46ch;padding:0;list-style:none}
+.anruf .vorteile li{position:relative;padding-left:1.9rem;font-size:1.125rem;line-height:1.5}
+.anruf .vorteile li::before{content:"";position:absolute;left:.15rem;top:.42em;width:.95rem;height:.5rem;border:solid #1d1503;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.anruf .knopf{margin-top:2rem;background:var(--grund);color:var(--papier)}
+.anruf .knopf:hover{background:var(--flaeche-hell);color:var(--papier)}
+.anruf .knopf:focus-visible{outline-color:var(--grund)}
+.anruf .sonst{font-size:1rem;margin-top:1.1rem}
+.ergebnis-hero .knopf{margin-top:2rem}
+.kalender{background:#fff;scroll-margin-top:0;outline:0}
+.kalender iframe{display:block;width:100%;max-width:64rem;height:50rem;margin-inline:auto;border:0}
 .anruf .foto{align-self:stretch;min-height:22rem;margin-top:calc(-1*clamp(3.5rem,7vw,6.5rem));margin-right:calc(-1*var(--rand));background:url(../bilder/joachim-surfbrett-hoch.webp) 68% 12%/cover}
 .zweispalt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,8vw,8rem);align-items:start}
 .zweispalt h2{font-size:clamp(1.8rem,3.2vw,2.9rem);max-width:16ch}
@@ -286,7 +296,8 @@ form .knopf{margin-top:1.7rem}
   .schluss::after{background:linear-gradient(0deg,rgba(8,37,38,.96) 38%,rgba(8,37,38,.1) 72%)}
   .schluss .bild img{object-position:50% 0}
   .schluss{align-items:end;min-height:86svh}
-  .schluss .knopf,.plus .knopf,form .knopf{width:100%}
+  .schluss .knopf,.plus .knopf,form .knopf,.anruf .knopf,.ergebnis-hero .knopf{width:100%}
+  .kalender iframe{height:60rem}
   .quiz-seite{grid-template-rows:auto 1fr;align-content:start}
   .ring-unter{display:none}
   .ring-mitte{transform:translateY(12px)}
