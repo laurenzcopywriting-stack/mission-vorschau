@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Frage 1 von 12 | Quiz von Joachim Buff</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#082526">
+<link rel="preload" href="fonts/opensans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="bilder/logo-ring.webp">
+<link rel="stylesheet" href="css/style.css?v=3012k">
+</head>
+<body class="quiz-seite">
+<header class="quiz-kopf">
+  <a href="index.html"><img src="bilder/logo.webp" width="522" height="201" alt="Make a Better World, zur Startseite des Quiz"></a>
+  <button class="zurueck" type="button" hidden>Eine Frage zurück</button>
+</header>
+<main class="quiz">
+  <div class="ring-halter" id="ring"><p class="stand" id="stand" aria-hidden="true"></p></div>
+  <div id="buehne">
+    <noscript><h1>Für das Quiz brauchen Sie JavaScript</h1><p class="einleitung">Schreiben Sie mir gern direkt: <a href="mailto:info@makeabetterworld.de">info@makeabetterworld.de</a></p></noscript>
+  </div>
+</main>
+
+<template id="kontakt">
+  <form novalidate>
+    <h1 tabindex="-1">Geschafft. Wohin darf Ihre Auswertung?</h1>
+    <p class="einleitung">Sie sehen das Ergebnis gleich hier und bekommen es per E-Mail. Damit ich es auch persönlich mit Ihnen durchgehen kann, brauche ich Ihre Telefonnummer.</p>
+    <div class="felder">
+      <div class="feld"><label for="vorname">Vorname</label><input id="vorname" name="vorname" autocomplete="given-name" required aria-describedby="e-vorname"><p class="fehler" id="e-vorname"></p></div>
+      <div class="feld"><label for="nachname">Nachname</label><input id="nachname" name="nachname" autocomplete="family-name" required aria-describedby="e-nachname"><p class="fehler" id="e-nachname"></p></div>
+      <div class="feld breit"><label for="email">E-Mail-Adresse</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" required aria-describedby="e-email"><p class="fehler" id="e-email"></p></div>
+      <div class="feld breit"><label for="telefon">Telefonnummer</label><input id="telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-telefon"><p class="fehler" id="e-telefon"></p></div>
+      <fieldset class="zeiten"><legend>Wann erreiche ich Sie am besten?</legend><div>
+        <label><input type="radio" name="zeit" value="Vormittag" checked><span>Vormittag</span></label>
+        <label><input type="radio" name="zeit" value="Nachmittag"><span>Nachmittag</span></label>
+        <label><input type="radio" name="zeit" value="früher Abend"><span>Früher Abend</span></label></div>
+      </fieldset>
+
+      <div class="zustimmung"><input type="checkbox" id="ok" name="einwilligung" required aria-describedby="e-ok"><label for="ok">Ich bin einverstanden, dass Joachim Buff (Make a Better World) mich zu meinem Ergebnis und seinen Coaching-Angeboten anruft und mir dazu per E-Mail und WhatsApp schreibt. Das kann ich jederzeit widerrufen, zum Beispiel per E-Mail an info@makeabetterworld.de. Mehr in der <a href="https://find-your-mission.com/datenschutz/" target="_blank" rel="noopener">Datenschutzerklärung</a>.</label><p class="fehler" id="e-ok"></p></div>
+    </div>
+    <button class="knopf" type="submit">Auswertung ansehen</button>
+    <p class="fehler" id="e-senden" role="alert"></p>
+  </form>
+</template>
+<script src="js/quiz-daten.js?v=3012k"></script>
+<script src="js/ring.js?v=3012k"></script>
+<script src="js/quiz.js?v=3012k"></script>
+</body>
+</html>
